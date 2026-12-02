@@ -5,6 +5,7 @@
 ![Status](https://img.shields.io/badge/Status-Active%20Framework-blue)
 ![Regulation](https://img.shields.io/badge/MiCA-Title%20II%20%C2%B7%20Art.%204--15-lightgrey)
 ![Jurisdiction](https://img.shields.io/badge/Jurisdiction-EU%20%2F%20CNMV%20(Spain)-green)
+![License](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey)
 
 ---
 
@@ -73,6 +74,12 @@ This framework covers **Title II only** — crypto-assets other than ARTs and EM
 | **Title IV** | E-Money Tokens (EMTs) | ❌ No — separate authorisation regime |
 
 <!-- TODO: Insertar referencia a los requisitos específicos de Títulos III y IV -->
+
+---
+
+## 📄 License
+
+[CC BY 4.0](LICENSE) © 2026 Federico Losada Facente — reuse and adapt with attribution.
 
 ---
 
