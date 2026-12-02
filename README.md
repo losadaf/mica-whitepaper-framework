@@ -48,4 +48,34 @@ This repository provides:
 
 ---
 
-<!-- TODO: Insertar segundo bloque (secciones restantes del README) -->
+## 🧭 How to use this framework
+
+| If you are... | Start with |
+| :--- | :--- |
+| Assessing whether a white paper is required at all | [`diagrams/authorization-flow.md`](diagrams/authorization-flow.md) — exemption check (Art. 4) |
+| Auditing a draft before notification | [`checklists/mica-title-ii-checklist.md`](checklists/mica-title-ii-checklist.md) — Annex I, Parts A–J |
+| Writing or reviewing the document itself | [`guidelines/whitepaper-drafting-guide.md`](guidelines/whitepaper-drafting-guide.md) — principles and red-flag language |
+
+> [!TIP]
+> The checklists verify that something is **present**. The drafting guide verifies that
+> what is present is **defensible**. Both are needed; neither replaces legal counsel.
+
+---
+
+## ⚠️ Scope Boundaries
+
+This framework covers **Title II only** — crypto-assets other than ARTs and EMTs.
+
+| Regime | Instrument | Covered here |
+| :--- | :--- | :--- |
+| **Title II** | Other crypto-assets | ✅ Yes |
+| **Title III** | Asset-Referenced Tokens (ARTs) | ❌ No — separate authorisation regime |
+| **Title IV** | E-Money Tokens (EMTs) | ❌ No — separate authorisation regime |
+
+<!-- TODO: Insertar referencia a los requisitos específicos de Títulos III y IV -->
+
+---
+
+## 📬 Contact
+
+**Federico Losada Facente** — [LinkedIn](https://linkedin.com/in/losadafacentef) · [GitHub](https://github.com/losadaf)
