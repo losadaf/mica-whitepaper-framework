@@ -1,0 +1,9 @@
+# Only needed to regenerate the chart in ../examples/assets/
+#
+#   python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+#   .venv/bin/python make_art7_visual.py
+#
+# matplotlib>=3.7 draws the figure; Pillow re-saves it as RGB with 300 DPI
+# metadata so GitHub renders it identically on light and dark themes.
+matplotlib>=3.7
+pillow>=9.0
