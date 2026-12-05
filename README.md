@@ -55,6 +55,7 @@ This repository provides:
 | If you are... | Start with |
 | :--- | :--- |
 | Assessing whether a white paper is required at all | [`diagrams/authorization-flow.md`](diagrams/authorization-flow.md) — exemption check (Art. 4) |
+| Unsure whether the asset is Title II, an ART or an EMT | [Where Title III and Title IV diverge](#-where-title-iii-and-title-iv-diverge) — authorisation vs notification |
 | Auditing a draft before notification | [`checklists/mica-title-ii-checklist.md`](checklists/mica-title-ii-checklist.md) — Annex I, Parts A–J |
 | Writing or reviewing the document itself | [`guidelines/whitepaper-drafting-guide.md`](guidelines/whitepaper-drafting-guide.md) — principles and red-flag language |
 | Auditing the campaign that goes out *after* publication | [`examples/art-7-marketing-audit-sample.md`](examples/art-7-marketing-audit-sample.md) — Art. 7 redlining matrix and pre-publication gate |
@@ -65,17 +66,39 @@ This repository provides:
 
 ---
 
-## ⚠️ Scope Boundaries
+## 🔀 Where Title III and Title IV diverge
 
-This framework covers **Title II only** — crypto-assets other than ARTs and EMTs.
+The checklists in this repository do **not** apply to ARTs or EMTs, and that is deliberate: the two regimes replace the Title II logic with an **authorisation** logic. The differences are structural, not cosmetic.
 
-| Regime | Instrument | Covered here |
-| :--- | :--- | :--- |
-| **Title II** | Other crypto-assets | ✅ Yes |
-| **Title III** | Asset-Referenced Tokens (ARTs) | ❌ No — separate authorisation regime |
-| **Title IV** | E-Money Tokens (EMTs) | ❌ No — separate authorisation regime |
+| Dimension | Title II — other crypto-assets | Title III — ARTs (Art. 16–47) | Title IV — EMTs (Art. 48–58) |
+| :--- | :--- | :--- | :--- |
+| **Who may offer** | Any legal person (Art. 4) | Only the **issuer**, authorised under Art. 21 — or a credit institution under Art. 17 (Art. 16) | Only a **credit institution or an e-money institution** (Art. 48(1)(a)) |
+| **NCA gate** | Notification, **no prior approval** (Art. 8(3)) | **Ex-ante authorisation required** (Art. 16, 20–21) | Authorisation as CI/EMI, then notified white paper (Art. 48) |
+| **White paper** | Annex I (Parts A–J) | **Annex II** (Art. 19) — adds reserve-of-assets disclosure | **Annex III** (Art. 51) — no reserve chapter |
+| **Marketing** | Art. 7 (a)–(e), no prior approval | **Art. 29** — same (a)–(d), **no 7(1)(e) disclaimer**, but adds a redemption-right statement (29(2)), website publication (29(3)) and no pre-publication marketing (29(6)) | **Art. 53** — mirrors Art. 29, plus redemption **at par value** (53(2)) |
+| **Backing** | None required | **Reserve of assets**, legally segregated (Art. 36–38) | Funds received exchanged 1:1, safeguarded (Art. 49, 54) |
+| **Redemption** | N/A | Permanent right of redemption (Art. 39) | At any time **and at par value** (Art. 49(4)) |
+| **Interest** | Permitted | **Prohibited** (Art. 40) | **Prohibited** (Art. 50) |
+| **Significant-token regime** | N/A | Art. 43–45 | Art. 56–58 |
 
-<!-- TODO: Insertar referencia a los requisitos específicos de Títulos III y IV -->
+> [!IMPORTANT]
+> **The most common cross-title error** is assuming Art. 7(1)(e) applies to ARTs and EMTs. It does not: Arts. 29 and 53 list their own requirements and **omit the "not reviewed or approved by any competent authority" statement**. Copying a Title II marketing disclaimer onto an ART campaign is not merely unnecessary — it is factually wrong, because an ART white paper *has* been approved.
+>
+> The mirror-image error is applying the Title II "no prior approval" rule to ARTs. There, approval is the whole point.
+
+### Minimum document set per title
+
+| Title | White paper content | Marketing rules | Authorisation dossier |
+| :--- | :--- | :--- | :--- |
+| **II** | Annex I | Art. 7 | — (notification only) |
+| **III** | Annex II (Art. 19) | Art. 29 | Art. 18–21 |
+| **IV** | Annex III (Art. 51) | Art. 53 | CI/EMI licence + Art. 48 |
+
+> [!NOTE]
+> **Scope of this repository.** The audit checklists, drafting guidelines and worked
+> examples here implement **Title II**. The table above exists so a reader can
+> identify quickly whether their asset belongs in this framework at all — many
+> projects discover they are an ART or an EMT only after reading Art. 16 or 48.
 
 > [!NOTE]
 > **Evidence artefacts.** The figure in `examples/art-7-marketing-audit-sample.md`
