@@ -62,7 +62,7 @@ This repository provides:
 
 > [!TIP]
 > The checklists verify that something is **present**. The drafting guide verifies that
-> what is present is **defensible**. Both are needed; neither replaces legal counsel.
+> what is present is **defensible**. You need both, and neither one replaces a lawyer.
 
 ---
 
